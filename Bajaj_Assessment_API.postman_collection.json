@@ -1,0 +1,271 @@
+{
+  "info": {
+    "name": "Bajaj Assessment API",
+    "description": "REST API for mathematical operations and AI questions",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["health"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Fibonacci",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fibonacci\": 7\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Prime Numbers",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prime\": [2, 4, 7, 9, 11]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LCM",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"lcm\": [12, 18, 24]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "HCF",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"hcf\": [24, 36, 60]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AI Question",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"AI\": \"What is the capital city of Maharashtra?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Error - Empty Body",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Error - Multiple Keys",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fibonacci\": 5,\n  \"prime\": [2, 3]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Error - Invalid Type",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fibonacci\": \"abc\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Edge - Fibonacci 0",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fibonacci\": 0\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Edge - Fibonacci 1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fibonacci\": 1\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Edge - No Primes",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prime\": [4, 6, 8, 9]\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/bfhl",
+          "host": ["{{baseUrl}}"],
+          "path": ["bfhl"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
