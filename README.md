@@ -12,6 +12,8 @@
 
 ## Submission Checklist
 
+- **Base URL** - https://bajaj-assessment-five.vercel.app/
+
 ### Core Deliverables
 - **POST /bfhl** - All 5 operations implemented (fibonacci, prime, lcm, hcf, AI)
 - **GET /health** - Health check endpoint
